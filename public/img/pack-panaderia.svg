@@ -1,0 +1,9 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FBF7EF"/>
+  <!-- Bread illustration -->
+  <path d="M50 130 C50 110, 80 90, 120 90 C160 90, 190 110, 190 130 Z" fill="#E8DCC4" stroke="#222724" stroke-width="4"/>
+  <path d="M150 130 C150 115, 175 100, 210 100 C245 100, 270 115, 270 130 Z" fill="#D3C29D" stroke="#222724" stroke-width="4"/>
+  <line x1="80" y1="110" x2="95" y2="125" stroke="#222724" stroke-width="4" stroke-linecap="round"/>
+  <line x1="110" y1="105" x2="125" y2="120" stroke="#222724" stroke-width="4" stroke-linecap="round"/>
+  <line x1="140" y1="105" x2="155" y2="120" stroke="#222724" stroke-width="4" stroke-linecap="round"/>
+</svg>

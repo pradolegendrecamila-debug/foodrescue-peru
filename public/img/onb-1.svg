@@ -1,0 +1,13 @@
+<svg width="280" height="280" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="280" rx="20" fill="#FBF7EF"/>
+  <!-- Bakery Cabinet -->
+  <rect x="40" y="80" width="200" height="150" rx="10" fill="#E8DCC4" stroke="#222724" stroke-width="6"/>
+  <line x1="40" y1="150" x2="240" y2="150" stroke="#222724" stroke-width="4"/>
+  <!-- Croissant/Bread inside -->
+  <path d="M60 130 C70 115, 90 115, 100 130" stroke="#FF6B35" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M180 130 C190 120, 210 120, 220 130 Z" fill="#1B7A4B"/>
+  <!-- Clock showing 8 PM -->
+  <circle cx="210" cy="50" r="25" fill="#FFFFFF" stroke="#222724" stroke-width="4"/>
+  <line x1="210" y1="50" x2="210" y2="35" stroke="#222724" stroke-width="4" stroke-linecap="round"/>
+  <line x1="210" y1="50" x2="225" y2="50" stroke="#FF6B35" stroke-width="4" stroke-linecap="round"/>
+</svg>

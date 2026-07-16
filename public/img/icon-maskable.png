@@ -1,0 +1,9 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Kraft Paper Bag Body -->
+  <path d="M120 180 L392 180 L360 460 L152 460 Z" fill="#E8DCC4" stroke="#222724" stroke-width="12" stroke-linejoin="round"/>
+  <!-- Bag Fold (Top flaps) -->
+  <path d="M120 180 L200 120 L312 120 L392 180 Z" fill="#D3C29D" stroke="#222724" stroke-width="12" stroke-linejoin="round"/>
+  <!-- Green Leaf Detail on the Fold -->
+  <path d="M256 120 C220 80, 220 40, 256 20 C292 40, 292 80, 256 120 Z" fill="#1B7A4B" stroke="#222724" stroke-width="8"/>
+  <path d="M256 40 L256 110" stroke="#FBF7EF" stroke-width="4" stroke-linecap="round"/>
+</svg>

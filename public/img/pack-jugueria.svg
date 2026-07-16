@@ -1,0 +1,12 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FBF7EF"/>
+  <!-- Juice bottles -->
+  <rect x="60" y="60" width="50" height="110" rx="8" fill="#FFC24B" stroke="#222724" stroke-width="4"/>
+  <rect x="75" y="40" width="20" height="20" fill="#222724"/>
+  
+  <rect x="140" y="60" width="50" height="110" rx="8" fill="#FF6B35" stroke="#222724" stroke-width="4"/>
+  <rect x="155" y="40" width="20" height="20" fill="#222724"/>
+  
+  <!-- Banana -->
+  <path d="M210 90 C230 90, 250 110, 240 140 C235 120, 220 105, 210 90 Z" fill="#FFC24B"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FBF7EF"/>
+  <!-- Bag with veggies showing -->
+  <path d="M100 90 L200 90 L190 180 L110 180 Z" fill="#E8DCC4" stroke="#222724" stroke-width="4"/>
+  <!-- Tomato -->
+  <circle cx="120" cy="80" r="20" fill="#C0392B"/>
+  <path d="M120 60 L120 66" stroke="#1B7A4B" stroke-width="4" stroke-linecap="round"/>
+  <!-- Avocado -->
+  <path d="M180 85 C195 85, 195 60, 180 60 C165 60, 165 85, 180 85 Z" fill="#1B7A4B"/>
+  <circle cx="180" cy="72" r="6" fill="#FFC24B"/>
+</svg>

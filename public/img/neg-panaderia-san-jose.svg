@@ -1,0 +1,8 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="128" cy="128" r="120" fill="#E8DCC4" stroke="#222724" stroke-width="8"/>
+  <!-- Wheat ear -->
+  <path d="M128 60 L128 200" stroke="#222724" stroke-width="6" stroke-linecap="round"/>
+  <path d="M128 80 C115 70, 110 80, 128 100 C146 80, 141 70, 128 80 Z" fill="#FF6B35"/>
+  <path d="M128 110 C115 100, 110 110, 128 130 C146 110, 141 100, 128 110 Z" fill="#FF6B35"/>
+  <path d="M128 140 C115 130, 110 140, 128 160 C146 140, 141 130, 128 140 Z" fill="#FF6B35"/>
+</svg>

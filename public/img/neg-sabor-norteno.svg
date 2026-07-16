@@ -1,0 +1,6 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="128" cy="128" r="120" fill="#FF6B35"/>
+  <!-- Clay Pot (Olla de Barro) -->
+  <path d="M80 100 C80 80, 176 80, 176 100 C176 110, 190 180, 128 200 C66 180, 80 110, 80 100 Z" fill="#FBF7EF"/>
+  <line x1="70" y1="100" x2="186" y2="100" stroke="#0E3B26" stroke-width="10" stroke-linecap="round"/>
+</svg>

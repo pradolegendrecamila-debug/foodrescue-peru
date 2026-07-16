@@ -1,0 +1,8 @@
+<svg width="48" height="64" viewBox="0 0 48 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pin outer body -->
+  <path d="M24 0 C10.7 0, 0 10.7, 0 24 C0 42 24 64, 24 64 C24 64, 48 42, 48 24 C48 10.7, 37.3 0, 24 0 Z" fill="#1B7A4B" stroke="#0E3B26" stroke-width="3"/>
+  <!-- White circle inner -->
+  <circle cx="24" cy="24" r="14" fill="#FBF7EF"/>
+  <!-- Leaf icon inside -->
+  <path d="M24 32 C19 28, 19 22, 24 16 C29 22, 29 28, 24 32 Z" fill="#1B7A4B"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FBF7EF"/>
+  <!-- Cake slice -->
+  <path d="M50 150 L200 150 L180 70 Z" fill="#E8DCC4" stroke="#0E3B26" stroke-width="4"/>
+  <!-- Cake frosting layers -->
+  <line x1="88" y1="120" x2="192" y2="120" stroke="#0E3B26" stroke-width="6"/>
+  <line x1="124" y1="90" x2="185" y2="90" stroke="#1B7A4B" stroke-width="6"/>
+  <!-- Cherry -->
+  <circle cx="180" cy="55" r="10" fill="#C0392B"/>
+</svg>

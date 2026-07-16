@@ -1,0 +1,12 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FBF7EF"/>
+  <!-- Container with lomo saltado styled geometric shapes -->
+  <rect x="40" y="60" width="220" height="110" rx="10" fill="#FFFFFF" stroke="#222724" stroke-width="4"/>
+  <!-- Rice shape -->
+  <circle cx="80" cy="115" r="25" fill="#E8DCC4"/>
+  <!-- Lomo meat shapes -->
+  <rect x="130" y="100" width="50" height="16" rx="4" fill="#0E3B26"/>
+  <rect x="150" y="125" width="60" height="16" rx="4" fill="#FF6B35"/>
+  <!-- Onion/tomato -->
+  <path d="M190 95 C195 105, 215 105, 220 95 Z" fill="#C0392B"/>
+</svg>

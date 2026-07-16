@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+:root {
+  --fr-verde: #1B7A4B;
+  --fr-verde-hondo: #0E3B26;
+  --fr-naranja: #FF6B35;
+  --fr-crema: #FBF7EF;
+  --fr-kraft: #E8DCC4;
+  --fr-carbon: #222724;
+  --fr-gris: #6B7269;
+  --fr-oro: #FFC24B;
+  --fr-rojo: #C0392B;
+  --fr-blanco: #FFFFFF;
+}
+
+@theme {
+  --color-fr-verde: var(--fr-verde);
+  --color-fr-verde-hondo: var(--fr-verde-hondo);
+  --color-fr-naranja: var(--fr-naranja);
+  --color-fr-crema: var(--fr-crema);
+  --color-fr-kraft: var(--fr-kraft);
+  --color-fr-carbon: var(--fr-carbon);
+  --color-fr-gris: var(--fr-gris);
+  --color-fr-oro: var(--fr-oro);
+  --color-fr-rojo: var(--fr-rojo);
+  --color-fr-blanco: var(--fr-blanco);
+
+  --font-display: var(--font-bricolage), sans-serif;
+  --font-body: var(--font-instrument), sans-serif;
+  --font-util: var(--font-ibm-plex-mono), monospace;
+
+  --animate-pulse-slow: pulse-slow 1s ease-in-out infinite;
+  --animate-stamp-fall: stamp-fall 400ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+  }
+  @keyframes stamp-fall {
+    0% {
+      transform: scale(3) rotate(-35deg);
+      opacity: 0;
+      filter: blur(4px);
+    }
+    100% {
+      transform: scale(1) rotate(-8deg);
+      opacity: 1;
+      filter: blur(0);
+    }
+  }
+}
+
+/* Accessibility visible focus */
+*:focus-visible {
+  outline: 2px solid var(--fr-verde);
+  outline-offset: 2px;
+}
+
+/* Base styles override */
+body {
+  background-color: var(--fr-crema);
+  color: var(--fr-carbon);
+  font-family: var(--font-instrument), sans-serif;
+}
+
+/* Transition utility */
+.transition-fr {
+  transition: all 180ms ease-out;
+}
+
+/* Ticket bottom cutout using radial gradient */
+.ticket-cutout-bottom {
+  height: 8px;
+  background-image: radial-gradient(circle at 50% 0%, var(--fr-crema) 6px, transparent 7px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+/* Ticket top cutout using radial gradient */
+.ticket-cutout-top {
+  height: 8px;
+  background-image: radial-gradient(circle at 50% 100%, var(--fr-crema) 6px, transparent 7px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+  position: absolute;
+  top: -8px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+/* Bakers paper kraft texture overlay (using SVG data URI for self-containment) */
+.kraft-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Custom styles for maps and scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--fr-crema);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--fr-kraft);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fr-gris);
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+  .animate-pulse-slow, .animate-stamp-fall {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: rotate(-8deg) !important;
+  }
+}

@@ -1,0 +1,9 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="128" cy="128" r="120" fill="#1B7A4B"/>
+  <!-- Shopping Basket -->
+  <rect x="60" y="110" width="136" height="80" rx="10" fill="#FBF7EF"/>
+  <path d="M90 110 L128 60 L166 110" stroke="#FBF7EF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <line x1="100" y1="140" x2="100" y2="180" stroke="#1B7A4B" stroke-width="6" stroke-linecap="round"/>
+  <line x1="128" y1="140" x2="128" y2="180" stroke="#1B7A4B" stroke-width="6" stroke-linecap="round"/>
+  <line x1="156" y1="140" x2="156" y2="180" stroke="#1B7A4B" stroke-width="6" stroke-linecap="round"/>
+</svg>

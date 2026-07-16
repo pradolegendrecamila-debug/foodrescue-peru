@@ -1,0 +1,11 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="128" cy="128" r="120" fill="#FFC24B"/>
+  <!-- Slice of Orange -->
+  <circle cx="128" cy="128" r="80" fill="#FFFFFF"/>
+  <circle cx="128" cy="128" r="70" fill="#FF6B35"/>
+  <!-- Wedges -->
+  <line x1="128" y1="58" x2="128" y2="198" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="58" y1="128" x2="198" y2="128" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="78" y1="78" x2="178" y2="178" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="78" y1="178" x2="178" y2="78" stroke="#FFFFFF" stroke-width="6"/>
+</svg>

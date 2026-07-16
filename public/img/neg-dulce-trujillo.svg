@@ -1,0 +1,7 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="128" cy="128" r="120" fill="#E8DCC4"/>
+  <!-- Cupcake -->
+  <path d="M80 130 H176 L160 200 H96 Z" fill="#0E3B26"/>
+  <path d="M70 130 C70 100, 100 80, 128 80 C156 80, 186 100, 186 130 Z" fill="#FFC24B"/>
+  <circle cx="128" cy="70" r="12" fill="#C0392B"/>
+</svg>

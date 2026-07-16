@@ -1,0 +1,9 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FBF7EF"/>
+  <!-- Coffee & Croissants -->
+  <rect x="50" y="80" width="70" height="90" rx="8" fill="#0E3B26"/>
+  <path d="M50 100 H120" stroke="#FBF7EF" stroke-width="4"/>
+  <!-- Croissant -->
+  <path d="M160 140 C170 115, 210 115, 220 140" stroke="#FF6B35" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M210 150 C215 135, 245 135, 250 150" stroke="#FF6B35" stroke-8="8" stroke-linecap="round" fill="none"/>
+</svg>

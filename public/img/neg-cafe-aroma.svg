@@ -1,0 +1,9 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="128" cy="128" r="120" fill="#0E3B26"/>
+  <!-- Coffee cup -->
+  <path d="M60 100 H170 V160 C170 190, 140 210, 105 210 C70 210, 40 190, 40 160 Z" fill="#FBF7EF"/>
+  <!-- Cup handle -->
+  <path d="M170 120 H195 C205 120, 205 150, 170 150" stroke="#FBF7EF" stroke-width="12" fill="none"/>
+  <!-- Leaf detail on cup -->
+  <path d="M105 130 C95 120, 95 110, 105 100 C115 110, 115 120, 105 130 Z" fill="#1B7A4B"/>
+</svg>

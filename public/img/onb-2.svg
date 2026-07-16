@@ -1,0 +1,17 @@
+<svg width="280" height="280" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="280" rx="20" fill="#FBF7EF"/>
+  <!-- Silhouette Plaza de Armas Trujillo -->
+  <path d="M20 220 L50 200 L60 220 L100 220 L120 170 L140 220 L180 220 L200 190 L220 220 L260 220" stroke="#E8DCC4" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- Map Grid lines -->
+  <line x1="40" y1="20" x2="40" y2="260" stroke="#E8DCC4" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="140" y1="20" x2="140" y2="260" stroke="#E8DCC4" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="240" y1="20" x2="240" y2="260" stroke="#E8DCC4" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="20" y1="120" x2="260" y2="120" stroke="#E8DCC4" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Map Pin Bouncing -->
+  <g transform="translate(115, 60)">
+    <path d="M24 0 C10.7 0, 0 10.7, 0 24 C0 42 24 64, 24 64 C24 64, 48 42, 48 24 C48 10.7, 37.3 0, 24 0 Z" fill="#1B7A4B" stroke="#0E3B26" stroke-width="3"/>
+    <circle cx="24" cy="24" r="8" fill="#FBF7EF"/>
+  </g>
+  <!-- Search Radius Circle -->
+  <circle cx="139" cy="124" r="50" stroke="#FF6B35" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+</svg>

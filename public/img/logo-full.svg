@@ -1,0 +1,12 @@
+<svg width="240" height="64" viewBox="0 0 240 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Small Isotipo on the left -->
+  <g transform="scale(0.08) translate(40, 60)">
+    <path d="M120 180 L392 180 L360 460 L152 460 Z" fill="#E8DCC4" stroke="#0E3B26" stroke-width="16" stroke-linejoin="round"/>
+    <path d="M120 180 L200 120 L312 120 L392 180 Z" fill="#D3C29D" stroke="#0E3B26" stroke-width="16" stroke-linejoin="round"/>
+    <path d="M256 120 C220 80, 220 40, 256 20 C292 40, 292 80, 256 120 Z" fill="#1B7A4B" stroke="#0E3B26" stroke-width="12"/>
+  </g>
+  <!-- Text Wordmark -->
+  <text x="60" y="38" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="20" fill="#0E3B26">FoodRescue</text>
+  <text x="172" y="38" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="20" fill="#1B7A4B">Perú</text>
+  <text x="60" y="52" font-family="monospace" font-size="9" letter-spacing="2" fill="#6B7269">TRUJILLO · PERÚ</text>
+</svg>
